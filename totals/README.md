@@ -1,6 +1,6 @@
 ## Last 30 Days
-Tweets: 1780 (59 per day)\
-Likes: 4365 (146 per day)
+Tweets: 1784 (59 per day)\
+Likes: 4361 (145 per day)
 
 ## 24 Hours
 Max: [**341**](../misc/most-tweets_24-hr.csv) - From `2024-11-23 14:29:53 CST` To `2024-11-24 14:28:44 CST`
