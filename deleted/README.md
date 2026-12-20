@@ -1,3 +1,30 @@
+#### [Sat Dec 19, 2026 22:31:15 UTC]
+
+@elonmusk - RT @TheJadeWarwick: Zero remorse, self awareness or decorum. Evil. https://x.com/elonmusk/status/2134416297048089037
+
+<img src="https://raw.githubusercontent.com/cmj/elontweets/main/deleted/screenshots/2134416297048089037.png" width="300">
+
+Boosting fake content:
+
+***Birdwatch note***
+This is a AI generated video, and not Yana Jackson, who was released on the 18th of December. There is a clear watermark on the bottom left stating so.
+
+---
+
+#### [Sat Dec 19, 2026 22:31:13 UTC]
+
+@elonmusk - @TheJadeWarwick Wow https://x.com/elonmusk/status/2134416289787449708
+
+<img src="https://raw.githubusercontent.com/cmj/elontweets/main/deleted/screenshots/2134416289787449708.png" width="300">
+
+
+Boosting fake content:
+
+***Birdwatch note***
+This is a AI generated video, and not Yana Jackson, who was released on the 18th of December. There is a clear watermark on the bottom left stating so.
+
+---
+
 #### [Tue Nov 03, 2026 14:35:34 UTC]
 
 @elonmusk - Vote red today! https://x.com/elonmusk/status/2117626744668905487 
